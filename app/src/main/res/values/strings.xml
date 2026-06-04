@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Fragment-ViewPager</string>
+    <string name="go_to_fragment_b">Go To Fragment B</string>
+    <string name="fragmentb">FragmentB</string>
+    <string name="fragmentmain">FragmentMain</string>
+    <string name="type_here">Type Here</string>
+    <string name="go_to_next">Go To Next</string>
+</resources>

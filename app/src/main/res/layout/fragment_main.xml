@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <EditText
+        android:id="@+id/edit_text_id"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/type_here"
+        android:layout_marginRight="4dp"
+        android:layout_marginLeft="4dp" />
+
+    <Button
+        android:id="@+id/btn_second_data"
+        android:layout_marginLeft="4dp"
+        android:layout_marginRight="4dp"
+        android:text="@string/go_to_next"
+        android:textSize="28sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="73dp"
+        android:gravity="center"
+        android:text="@string/fragmentmain"
+        android:textSize="40sp" />
+
+</LinearLayout>
